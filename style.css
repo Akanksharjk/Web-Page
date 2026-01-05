@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+.page1 .navbaar{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+.navbaar h1{
+    color: rgb(248, 212, 8);
+    font-size: 60px;
+}
+.navbaar ul{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+    font-size: 25px;
+}
+.navbaar button{
+     padding: 10px 20px;
+     border: none;
+     border-radius: 30px;
+     color: black;
+     font-family: 600;
+     text-align: center;
+}
+button i{
+    background-color: black;
+    color: white;
+    padding: 4px 4px;
+    border-radius: 30px;
+    font-size: 16px;
+}
+.hero{
+    background-color: black;
+    color: white;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    
+
+}
+.hero .hero1{
+    margin-top: 30px;
+}
+.hero .hero2{
+    margin-top: 30px;
+}
+.hero .hero3{
+    font-size: 30px;
+    font-weight: 100;
+    /* background-color: burlywood; */
+    padding: 30px;
+    border-radius: 55%;
+    box-shadow: 2px 2px rgb(161, 154, 154);
+}
+.villen{
+    height: 350px;
+    
+}
+.villen h1{
+     margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 380px;
+    color: white;
+}
+
+.part1{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.part1 img{
+    height: 350px;
+    width: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 20px; 
+}
+.part1 .as img{
+    height: 300px;
+    width: 300px;
+    border-radius: 60%;
+    /* padding: 20px; */
+}
+.part1 .wa img{
+    height: 300px;
+    width: 300px;
+    border-radius: 45px;
+}
+.part1 .la img{
+    height: 300px;
+    width: 300px;
+    border-radius: 60%;
+    
+}
+.part1 .da img{
+    height: 300px;
+    width: 300px;
+    border-radius: 45px;
+}
+.part1 .ua img{
+    height: 300px;
+    width: 300px;
+    border-radius: 60%;
+}
